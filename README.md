@@ -32,7 +32,7 @@ The main objective of this project was to apply front-end development concepts a
 ```text
 harshals-fitness-247/
 │
-├── Mainpage.html
+├── Index.html
 ├── bmrcalculator.html
 ├── workoutplanner.html
 ├── Dietpage.html
