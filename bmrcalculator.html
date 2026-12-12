@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bmr Calculator</title>
+ <link rel="stylesheet" href="style.css">
+     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+ <nav class="navbar">
+
+            <a href="Mainpage.html" class="logo">Harshals <span>Fitness</span> 24/7</a>
+            
+            <div class="navbarlinks">
+            <a href="Mainpage.html">HOME</a>   
+            <a href="Mainpage.html#why-us">WHY JOIN</a>
+            <a href="workoutplanner.html">WORKOUT PLANNER</a>
+            <a href="Dietpage.html">DIET SECTION</a>
+            <a href="contactus.html" class="join">JOIN NOW</a>
+            </div>
+            </nav>
+
+            <!--hero section-->
+            <section class="bmr-container"> 
+
+           <div class="bmr-content">
+
+                <h1>BMR Calculator</h1>
+
+           <h2>Why Calculate Your BMR?</h2>
+
+        <p>
+The Basal Metabolic Rate (BMR) Calculator estimates your basal metabolic rate—the amount of energy expended while at rest in a neutrally temperate environment, and in a post-absorptive state (meaning that the digestive system is inactive, which requires about 12 hours of fasting).
+        </p>   
+
+           <form class="bmrform">
+    <label for="age">Age:</label>
+    <input type="number" name="age" id="age" value="Age" placeholder=" Enter Age" required>
+    <br>
+    Gender:
+    <br>    
+    <label for="male">Male</label>
+    <input type="radio" name="Gender" id="Male" value="Male">
+    <br>
+    <label for="Female">Female</label>
+    <input type="radio" name="Gender" id="Female" value="Female" >
+    <br>
+    <label for="Height">Height(in cm):</label>
+    <input type="number" name="Height" id="Height" value="Height" placeholder="Enter Height in Cm" required>
+    <br>
+    <label for="Weight">Weight(in kg):</label>
+    <input type="number" name="Weight" id="Weight" value="Weight"placeholder="Enter in Kg">
+    <br>
+    <label for="activity">Activity Level:</label>
+<select id="activity" name="activity" required>
+    <option value="">Select Activity Level</option>
+    <option value="1.2">Sedentary (Little or no exercise)</option>
+    <option value="1.375">Light Exercise (1-3 days/week)</option>
+    <option value="1.55">Moderate Exercise (3-5 days/week)</option>
+    <option value="1.725">Heavy Exercise (6-7 days/week)</option>
+    <option value="1.9">Very Heavy Exercise (Physical job or intense training)</option>
+</select>
+<br>
+    <button type="submit">Calculate</button>
+    <button type="reset">Clear</button>
+    <div id="result"></div>
+</form>
+
+<!--bmr table-->
+<section class="activity-guide">
+
+    <h2>Understand Your Activity Level</h2>
+
+    <p class="activity-subtitle">
+        Your activity level helps estimate how many calories
+        your body needs throughout the day.
+    </p>
+
+    <div class="activity-cards">
+
+        <div class="activity-card">
+            <h3>Sedentary</h3>
+            <p>Little or no exercise. Mostly sitting throughout the day.</p>
+           
+        </div>
+
+        <div class="activity-card">
+            <h3>Light Activity</h3>
+            <p>Light exercise or walking around 1–3 days per week.</p>
+           
+        </div>
+
+        <div class="activity-card">
+            <h3>Moderate Activity</h3>
+            <p>Moderate workouts or exercise around 3–5 days per week.</p>
+            
+        </div>
+
+        <div class="activity-card">
+            <h3>Very Active</h3>
+            <p>Intense exercise or sports around 6–7 days per week.</p>
+            
+        </div>
+
+        <div class="activity-card">
+            <h3>Extra Active</h3>
+            <p>Very intense training combined with a physically demanding job.</p>
+            
+        </div>
+
+    </div>
+
+</section>
+
+<!-- activity-info -->
+<div class="activity-info">
+
+    <p><span>Exercise:</span> 15-30 minutes of elevated heart rate activity.</p>
+
+    <p><span>Intense Exercise:</span> 45-120 minutes of elevated heart rate activity.</p>
+
+    <p><span>Very Intense Exercise:</span> 2+ hours of elevated heart rate activity.</p>
+</div>
+<!--bmr benefits -->
+<section class="bmr-benefits">
+
+    <h2>Benefits of Knowing Your BMR</h2>
+
+    <div class="benefit-cards">
+
+        <div class="benefit-card">
+            <h3> Weight Loss</h3>
+            <p>Know how many calories to consume for healthy fat loss.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3> Muscle Gain</h3>
+            <p>Plan calorie surplus effectively for muscle growth.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3> Maintenance</h3>
+            <p>Maintain your current weight with proper nutrition.</p>
+        </div>
+
+    </div>
+</section>
+
+    <section class="bmr-note">
+
+    <h2>Important Note</h2>
+
+    <p>
+        BMR is only an estimate. Actual calorie requirements
+        may vary depending on age, body composition, activity
+        level, and health conditions.
+    </p>
+
+</section>
+</div>
+</section>
+
+ <footer>
+            <h2>Harshals Fitness</h2>
+            
+            <P>Transform Your Body. Transfrom Your life</P>
+
+             <div class="footer-links">
+        <a href="Mainpage.html">Home</a>
+        <a href="Mainpage.html#why-us">Why Choose Us</a>
+        <a href="bmrcalculator.html">BMR Calculator</a>
+        <a href="workoutplanner.html">Workout Planner</a>
+        <a href="Dietpage.html">Diet Plans</a>
+        <a href="contactus.html">Contact us</a>
+    </div>
+    <hr>
+        <p>© 2026 Harshals Fitness. All Rights Reserved.</p>
+
+        </footer>
+        <script src="bmr.js"></script>
+</body>
+</html>
+	
+
+
+	

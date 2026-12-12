@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Harshals Fitness 24/7</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <a href="Mainpage.html" class="logo">
+            Harshals <span>Fitness</span> 24/7
+        </a>
+
+        <div class="navbarlinks">
+
+            <a href="Mainpage.html">HOME</a>
+            <a href="Mainpage.html#why-us">WHY JOIN</a>
+            <a href="bmrcalculator.html">BMR CALCULATOR</a>
+            <a href="workoutplanner.html">WORKOUT PLANNER</a>
+            <a href="Dietpage.html">DIET SECTION</a>
+         
+
+        </div>
+
+    </nav>
+
+
+    <!-- CONTACT PAGE -->
+
+    <main class="contact-page">
+
+        <!-- CONTACT INTRO -->
+
+        <section class="contact-intro">
+
+            <span class="contact-tag">GET IN TOUCH</span>
+
+            <h1>Let's Start Your Fitness Journey Together.</h1>
+
+            <p>
+                Have questions about our workout plans, diet programs
+                or fitness guidance? We are here to help you.
+
+                Fill out the form and tell us what you are looking for.
+                Let's take the first step towards a healthier lifestyle.
+            </p>
+
+            <div class="contact-points">
+
+                <div class="contact-point">
+                    <span>01</span>
+                    <div>
+                        <h3>Workout Guidance</h3>
+                        <p>Find a training routine that matches your goals.</p>
+                    </div>
+                </div>
+
+                <div class="contact-point">
+                    <span>02</span>
+                    <div>
+                        <h3>Diet & Nutrition</h3>
+                        <p>Get guidance to build healthier eating habits.</p>
+                    </div>
+                </div>
+
+                <div class="contact-point">
+                    <span>03</span>
+                    <div>
+                        <h3>Personal Assistance</h3>
+                        <p>Share your requirements and fitness questions.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT FORM -->
+
+        <section class="contact-form-section">
+
+            <div class="form-heading">
+                <h2>Contact Us</h2>
+                <p>Fill in your details and we'll know how to help you.</p>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+
+                <div class="form-group">
+
+                    <label for="fullname">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="number">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="number"
+                        name="number"
+                        placeholder="Enter your phone number"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="query">What are you interested in?</label>
+
+                    <select name="query" id="query" required>
+
+                        <option value="" disabled selected>
+                            Select your query
+                        </option>
+
+                        <option value="diet">Diet & Nutrition</option>
+
+                        <option value="workout">Workout Plans</option>
+
+                        <option value="personal-training">Personal Training</option>
+
+                        <option value="collaboration">Collaboration</option>
+
+                        <option value="career">Career Opportunities</option>
+
+                        <option value="other">Other Queries</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="words">Tell Us More</label>
+
+                    <textarea
+                        name="words"
+                        id="words"
+                        rows="5"
+                        placeholder="Write a few words about your goals or query..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="contact-submit">
+                    SUBMIT YOUR QUERY
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Harshals Fitness</h2>
+
+        <p>Transform Your Body. Transform Your Life.</p>
+
+        <div class="footer-links">
+
+            <a href="Mainpage.html">Home</a>
+            <a href="Mainpage.html#why-us">Why Choose Us</a>
+            <a href="bmrcalculator.html">BMR Calculator</a>
+            <a href="workoutplanner.html">Workout Planner</a>
+            <a href="Dietpage.html">Diet Plans</a>
+            <a href="contactus.html">Contact Us</a>
+
+        </div>
+
+        <hr>
+
+        <p>© 2026 Harshals Fitness. All Rights Reserved.</p>
+
+    </footer>
+<script src="contact.js"></script>
+</body>
+</html>
